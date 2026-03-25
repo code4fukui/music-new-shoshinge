@@ -1,25 +1,26 @@
 # music-new-shoshinge
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A music player project featuring a playlist of songs inspired by the Shoshinge Buddhist text.
+music player
 
-## Demo
-The project can be accessed at the following URL: https://suno.com/playlist/fd164436-1b3b-4007-b829-17c6be0962b7
+**Live demo**: https://code4fukui.github.io/music-new-shoshinge/
 
-## Features
-- Playback of audio tracks with player controls
-- Playlist of songs with information such as title, image, and lyrics
-- Shuffle and next/previous track functionality
-- Support for Media Session API for integrating with external media controls
+## Technology Stack
 
-## Requirements
-This project is a web-based application and can be accessed through a web browser. No additional software is required to run it.
+**Browser modules (ES imports):**
 
-## Usage
-To use the music player, simply open the URL in a web browser. The playlist will be displayed, and you can click on individual songs to play them.
+- [`shuffle.js`](https://js.sabae.cc/shuffle.js)
+- [`EXT.js`](https://code4fukui.github.io/EXT/EXT.js)
 
-## Data / API
-The project uses a JSON file (`playlist.json`) to load the playlist data, including the song information and audio/image URLs.
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/music-new-shoshinge/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
